@@ -1,6 +1,10 @@
+## Sample Key Dump
+
+A sample key dump is available [here](https://github.com/cs5152-wireshark/documentation/blob/master/Key%20Dumps/ssh-decryption.txt).
+
 ## Installation
 
-First obtain a patched version of OpenSSH [here](https://github.com/cs5152-wireshark/openssh-portable/tree/rockon999/add-newkeys-dump). Checkout the `rockon999/add-newkeys-dump` branch.
+First obtain a patched version of OpenSSH [here](https://github.com/cs5152-wireshark/openssh-portable). Checkout the `wireshark` branch.
 
 ### Building
 
@@ -37,4 +41,13 @@ debug1: Authenticating to IP_ADDRESS as '$remote_user'
 debug3: hostkeys_foreach: reading file "/home/$user/.ssh/known_hosts"
 ```
 
+Most importantly you should see something approximately like this:
 
+```
+debug1: WSDUMP KEY_LEN_0 64 64
+debug1: WSDUMP KEY_LEN_1 64 64
+debug1: WSDUMP KEY_DUMP_0 0E69A8A4A7B81D1B87D205673C583055D9BBE06B9D5B89012E415A8022D3C903CBEA4EEB5A31360837D0426918BA307FDFA5FBEA82E813BCD531D46824FF24A7
+debug1: WSDUMP KEY_DUMP_1 289A22B735A799E7C4CDFDA1A3CFD77E3B5148F6B427F9ED101763DDF7DD2C5D1CA5801E04C98451C8FD09A1A468C04C62010BA6A27CD93AD92BD6A9473EECEE
+```
+
+These are the dumped secrets necessary for Wireshark decryption.
