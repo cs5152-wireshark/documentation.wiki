@@ -20,7 +20,7 @@ In your `ssh_config` file (usually found in `/path/to/install/etc/ssh_config`) a
 
 This will ensure openssh prints all relevant debugging information for Wireshark (or our current script).
 
-## Running OpenSSh
+## Running OpenSSH
 
 To run the modified version of OpenSSH use the following base:
 
