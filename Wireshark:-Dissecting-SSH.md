@@ -5,7 +5,7 @@ Our Wireshark patch currently supports SSH message dissection for unencrypted me
 
 First obtain a patched version of OpenSSH that supports unencrypted messages.  [This](./OpenSSH:-NONE-Cipher) page has setup instructions.
 
-You'll also need a patched version of Wireshark. Our current work for SSH dissection is on [this] (https://github.com/cs5152-wireshark/wireshark/tree/cs5152/ssh-dissection)branch.
+You'll also need a patched version of Wireshark. Our current work for SSH dissection is on [this](https://github.com/cs5152-wireshark/wireshark/tree/cs5152/ssh-dissection) branch.
 
 ## Running
 
