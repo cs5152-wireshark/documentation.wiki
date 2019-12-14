@@ -14,4 +14,4 @@ Build Wireshark as normal and examine the Info tab for the dissected messages.
 
 
 ## Decryption
-
+Currently, this path only attempts to dissect packets that have been sent with the `none` cipher. This means that decrypted packets sent using other ciphers will not be properly dissected. Future patches will integrate with the SSH Decryption patch in order to check if packets have been successfully decrypted regardless of the cipher used.
